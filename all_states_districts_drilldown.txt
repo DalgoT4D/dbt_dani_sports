@@ -1,0 +1,204 @@
+All States District Names
+========================
+
+Bihar (38 districts)
+-------------------------
+ 1. Araria
+ 2. Arwal
+ 3. Aurangabad
+ 4. Banka
+ 5. Begusarai
+ 6. Bhagalpur
+ 7. Bhojpur
+ 8. Buxar
+ 9. Darbhanga
+10. East Champaran
+11. Gaya
+12. Gopalganj
+13. Jamui
+14. Jehanabad
+15. Kaimur
+16. Katihar
+17. Khagaria
+18. Kishanganj
+19. Lakhisarai
+20. Madhepura
+21. Madhubani
+22. Munger
+23. Muzaffarpur
+24. Nalanda
+25. Nawada
+26. Patna
+27. Purnia
+28. Rohtas
+29. Saharsa
+30. Samastipur
+31. Saran
+32. Sheikhpura
+33. Sheohar
+34. Sitamarhi
+35. Siwan
+36. Supaul
+37. Vaishali
+38. West Champaran
+
+Jharkhand (24 districts)
+-----------------------------
+ 1. Bokaro
+ 2. Chatra
+ 3. Deoghar
+ 4. Dhanbad
+ 5. Dumka
+ 6. East Singhbhum
+ 7. Garhwa
+ 8. Giridih
+ 9. Godda
+10. Gumla
+11. Hazaribagh
+12. Jamtara
+13. Khunti
+14. Koderma
+15. Latehar
+16. Lohardaga
+17. Pakur
+18. Palamu
+19. Ramgarh
+20. Ranchi
+21. Sahibganj
+22. Saraikela-kharsawan
+23. Simdega
+24. West Singhbhum
+
+Madhya Pradesh (52 districts)
+----------------------------------
+ 1. Agar Malwa
+ 2. Alirajpur
+ 3. Anuppur
+ 4. Ashoknagar
+ 5. Balaghat
+ 6. Barwani
+ 7. Betul
+ 8. Bhind
+ 9. Bhopal
+10. Burhanpur
+11. Chhatarpur
+12. Chhindwara
+13. Damoh
+14. Datia
+15. Dewas
+16. Dhar
+17. Dindori
+18. Guna
+19. Gwalior
+20. Harda
+21. Hoshangabad
+22. Indore
+23. Jabalpur
+24. Jhabua
+25. Katni
+26. Khandwa
+27. Khargone
+28. Mandla
+29. Mandsaur
+30. Morena
+31. Narsinghpur
+32. Neemuch
+33. Niwari
+34. Panna
+35. Raisen
+36. Rajgarh
+37. Ratlam
+38. Rewa
+39. Sagar
+40. Satna
+41. Sehore
+42. Seoni
+43. Shahdol
+44. Shajapur
+45. Sheopur
+46. Shivpuri
+47. Sidhi
+48. Singrauli
+49. Tikamgarh
+50. Ujjain
+51. Umaria
+52. Vidisha
+
+Uttar Pradesh (75 districts)
+---------------------------------
+ 1. Agra
+ 2. Aligarh
+ 3. Ambedkar Nagar
+ 4. Amethi
+ 5. Amroha
+ 6. Auraiya
+ 7. Ayodhya
+ 8. Azamgarh
+ 9. Baghpat
+10. Bahraich
+11. Ballia
+12. Balrampur
+13. Banda
+14. Barabanki
+15. Bareilly
+16. Basti
+17. Bhadohi
+18. Bijnor
+19. Budaun
+20. Bulandshahr
+21. Chandauli
+22. Chitrakoot
+23. Deoria
+24. Etah
+25. Etawah
+26. Farrukhabad
+27. Fatehpur
+28. Firozabad
+29. Gautam Buddha Nagar
+30. Ghaziabad
+31. Ghazipur
+32. Gonda
+33. Gorakhpur
+34. Hamirpur
+35. Hapur
+36. Hardoi
+37. Hathras
+38. Jalaun
+39. Jaunpur
+40. Jhansi
+41. Kannauj
+42. Kanpur Dehat
+43. Kanpur Nagar
+44. Kasganj
+45. Kaushambi
+46. Kushinagar
+47. Lakhimpur Kheri
+48. Lalitpur
+49. Lucknow
+50. Maharajganj
+51. Mahoba
+52. Mainpuri
+53. Mathura
+54. Mau
+55. Meerut
+56. Mirzapur
+57. Moradabad
+58. Muzaffarnagar
+59. Pilibhit
+60. Pratapgarh
+61. Prayagraj
+62. Rae Bareli
+63. Rampur
+64. Saharanpur
+65. Sambhal
+66. Sant Kabir Nagar
+67. Shahjahanpur
+68. Shamli
+69. Shrawasti
+70. Siddharthnagar
+71. Sitapur
+72. Sonbhadra
+73. Sultanpur
+74. Unnao
+75. Varanasi
+

@@ -1,9 +1,28 @@
 version: 2
 
 sources:
-  - name: <source_name>
-    schema: <schema_name>
+  - name: staging_kobo_2023_2025
+    schema: "Staging_Kobo_2023_2025"
     tables:
-      - name: <table_name>
-        identifier: <table_name_in_db>
+      - name: daily_tracking_form
+        identifier: "ABC_Daily_Tracking_Form"
         description: <table_description>
+  
+  - name: state_prog_2023_2025
+    schema: "StateProg2023_2025"
+    tables:
+      - name: four_states
+        identifier: "4_States"
+        description: <table_description>
+  
+  - name: intermediate_staging
+    schema: intermediate_staging
+    tables:
+      - name: field_coordinator_ngo_lookup
+        identifier: field_coordinator_ngo_lookup
+        description: <table_description>
+      - name: state_district_lookup
+        identifier: state_district_lookup
+        description: <table_description>
+
+        
